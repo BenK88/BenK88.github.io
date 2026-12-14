@@ -1,67 +1,90 @@
 ---
 title: "Teaching"
-subtitle: "I teach."
+subtitle: "Below is all my past teaching experience from my time as an undergraduate and graduate student."
 title-block-banner: false
 ---
 
+# Graduate Student Teaching Assistant Experience
 
-## Class 1
+---
 
-::: {.grid}
+## Class 1: *ECE 270 - Fields and Waves*
 
-::: {.g-col-12 .g-col-md-2}
-![](files/images/placeholder1.jpg)
+<!-- ::: {.grid} -->
 
-:::
+<!-- ::: {.g-col-12 .g-col-md-2}
 
-::: {.g-col-12 .g-col-md-10}
+::: -->
 
-[Fall 2024](https://www.google.com), &nbsp; [Fall 2023](https://www.google.com)
+<!-- ::: {.g-col-12 .g-col-md-10} -->
 
-Class 1 introduction.
+<!-- <img src="place_holder.jpg"
+     alt="Placeholder"
+     style="float: left; width: 130px; margin: 0 20px 10px 0;"> -->
 
-:::
+**Terms Taught:** &nbsp; Spring 2026, &nbsp; Fall 2026
 
-:::
+ECE 270 is an undergraduate course designed to serve as an introduction to the fundamental mathematics and applications of fields and wave disturbances of these fields. Core concepts covered are transmission lines, electromagnetics in nonmagnetic media, acoustics, optics, and quantum mechanics. Concepts are linked through wave equations, boundary conditions, and reflection/transmission coefficients. As a greaduate student teaching assistant, I held office hours and exam review sessions, hosted several class lectures and weekly discussion sections, and graded homework assignments and exams.
+
+<!-- ::: -->
+
+---
+
+# Undergraduate Student Teaching Assistant Experience
+
+---
+
+## Class 1: *ENGR 110 - Design Your Engineering Experience*
+
+<!-- ::: {.grid} -->
+
+<!-- ::: {.g-col-12 .g-col-md-2} -->
+<!-- <img src="place_holder.jpg" 
+     <!-- alt="Place holder"
+     style="float: left; width: 130px; margin: 0 20px 10px 0;"> --> 
+
+<!-- :::
+
+::: {.g-col-12 .g-col-md-10} -->
+
+**Term Taught:** &nbsp; Fall 2021
+
+ENGR 110 is a first-year undergraduate course that introduces students to the discipline of engineering, along with an introduction to the various engineering majors available to students. As an undergraduate teaching assistant, I led weekly course discussions, assisted students with their assignments and projects, and attended weekly course meetings to give input on how to constantly improve the course.
+
+<br>
+
+<!-- ::: -->
+
+<!-- ::: -->
+
+## Class 2: *EECS 230 - Electromagnetics I*
+
+<!-- ::: {.grid}
+
+::: {.g-col-12 .g-col-md-2} -->
+<!-- <img src="images/EECS_230_cover_img.jpg" alt="Profile photo" width="130"> -->
+
+<figure style="float: right; width: 130px; margin: 0 20px 10px 0;">
+    <img src="images/EECS_230_cover_img.jpg"
+        alt="Placeholder"
+        style="display: block; width: 100%; height: auto; float: none;">
+    <figcaption>
+        <a href="https://ece.engin.umich.edu/academics/course-information/course-descriptions/eecs-230/">Image Source</a>
+    </figcaption>
+</figure>
+
+<!-- ::: -->
+
+<!-- ::: {.g-col-12 .g-col-md-10} -->
+
+**Terms Taught:** &nbsp; Winter 2022, &nbsp; Fall 2022, &nbsp; Winter 2023
+
+EECS 230 is an undergraduate electromagnetics introductory course for electrical engineering students. Topics covered include transmission lines, vector calculus, electro- and magnetostatics, and Maxwell's equations for time-varying fields. As an undergraduate teaching assistant for three semesters, I was responsible for conducting lab sessions, holding office hours and exam review sessions, and grading homework assignments and lab reports. I also updated the experimental protocols and developed refined methods for using the nanoVNA (vector network analyzer) units that students used the collect the scattering parameters.
+
+<!-- ::: -->
+
+<!-- ::: -->
 
 
-## Class 2
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-2}
-![](files/images/placeholder2.JPG)
-
-:::
-
-::: {.g-col-12 .g-col-md-10}
-
-[Spring 2025](https://www.google.com), &nbsp; [Fall 2023](https://www.google.com)
-
-Class 2 introduction.
-
-:::
-
-:::
-
-
-## Class 3
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-2}
-![](files/images/placeholder3.JPG)
-
-:::
-
-::: {.g-col-12 .g-col-md-10}
-
-[Spring 2025](https://www.google.com), &nbsp; [Spring 2024](https://www.google.com)
-
-Class 3 introduction. 
-
-:::
-
-:::
 
 

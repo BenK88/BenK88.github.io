@@ -11,6 +11,7 @@ author-meta: "Ben King"
 
 website:
   title: "Ben King | Nanophotonics Engineer"
+  # Appears in top-left corner of the website
 
   navbar:
     background: light
@@ -30,6 +31,10 @@ website:
             href: publications.qmd
           - text: Conference Proceedings
             href: conference_proceedings.qmd
+      - text: Teaching Experience
+        menu:
+          - text: Teaching Experience
+            href: teaching.qmd
 
       # - text: Industry Experience
       #   href: industry_experience.qmd
