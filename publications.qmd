@@ -43,5 +43,14 @@ Note: \* corresponding author
 ::: {#peer-reviewed}
 :::
 
+<figure style="float: left; width: 450px; margin: -30px 20px 0 0;">
+    <img src="images/Angle_ctrl_TOC_graphic.png"
+        alt="Placeholder"
+        style="display: block; width: 100%; height: auto; float: none;">
+    <!-- <figcaption>
+        <a href="https://ece.engin.umich.edu/academics/course-information/course-descriptions/eecs-230/">Image Source</a>
+    </figcaption> -->
+</figure>
+
 
 <!-- {{< include /files/includes/_socialshare.qmd >}} -->
