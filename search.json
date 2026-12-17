@@ -1,5 +1,61 @@
 [
   {
+    "objectID": "ToDo.html",
+    "href": "ToDo.html",
+    "title": "To Do",
+    "section": "",
+    "text": "To Do\n\nUpdate my XLSX to YML so that I can include a TOC image link direct in the excel and don’t have to manually enter the image"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ben King | Nanophotonics Engineer",
+    "section": "",
+    "text": "This is my personal website."
+  },
+  {
+    "objectID": "conference_proceedings.html",
+    "href": "conference_proceedings.html",
+    "title": "Conference Proceedings",
+    "section": "",
+    "text": "Note: * corresponding author"
+  },
+  {
+    "objectID": "conference_proceedings.html#conference-proceedings",
+    "href": "conference_proceedings.html#conference-proceedings",
+    "title": "Conference Proceedings",
+    "section": "Conference Proceedings",
+    "text": "Conference Proceedings\n\n\n\nControl of Light-Matter Interactions Through Molecular Design Benjamin P. King, Rachel E. Bangle, Hengming Li, *Maiken Mikkelsen May 6, 2026\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('MjAyNg=='); return false;\"&gt;2026&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('cGVlci1yZXZpZXdlZA=='); return false;\"&gt;peer-reviewed&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('cGxhc21vbmljcw=='); return false;\"&gt;plasmonics&lt;/span&gt;\n\n\nBenjamin P. King, Rachel E. Bangle, Hengming Li, *Maiken Mikkelsen. 2026. Control of Light-Matter Interactions Through Molecular Design. Optica Publishing Group.\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "aboutme.html",
+    "href": "aboutme.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a fourth year PhD student in the Department of Electrical and Computer Engineering at Duke University."
+  },
+  {
+    "objectID": "industry_experience.html",
+    "href": "industry_experience.html",
+    "title": "Industry Experience",
+    "section": "",
+    "text": "Embedded Systems Engineering Intern\n\nBorgWarner\n\nProduct Engineering Intern\n\nThe Woodbridge Group"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Note: * corresponding author"
+  },
+  {
+    "objectID": "publications.html#peer-reviewed-journal-papers",
+    "href": "publications.html#peer-reviewed-journal-papers",
+    "title": "Publications",
+    "section": "Peer-reviewed Journal Papers",
+    "text": "Peer-reviewed Journal Papers\n\n\n\nMolecular Control of Light–Matter Interactions in Plasmonic Nanogap Cavities Benjamin P. King, Rachel E. Bangle, Hengming Li, *Maiken Mikkelsen Oct 13, 2026\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('MjAyNg=='); return false;\"&gt;2026&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('cGVlci1yZXZpZXdlZA=='); return false;\"&gt;peer-reviewed&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('cGxhc21vbmljcw=='); return false;\"&gt;plasmonics&lt;/span&gt;\n\n\nBenjamin P. King, Rachel E. Bangle, Hengming Li, *Maiken Mikkelsen. 2026. Molecular Control of Light–Matter Interactions in Plasmonic Nanogap Cavities. ACS Photonics 13(21): 6527–6537. doi: 10.1021/acsphotonics.6c01950.\n\n\n \n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Teaching",
@@ -26,54 +82,5 @@
     "title": "Teaching",
     "section": "Class 2: EECS 230 - Electromagnetics I",
     "text": "Class 2: EECS 230 - Electromagnetics I\n\n\n\n\n\nImage Source\n\n\n\n\nTerms Taught:   Winter 2022,   Fall 2022,   Winter 2023\nEECS 230 is an undergraduate electromagnetics introductory course for electrical engineering students. Topics covered include transmission lines, vector calculus, electro- and magnetostatics, and Maxwell’s equations for time-varying fields. As an undergraduate teaching assistant for three semesters, I was responsible for conducting lab sessions, holding office hours and exam review sessions, and grading homework assignments and lab reports. I also updated the experimental protocols and developed refined methods for using the nanoVNA (vector network analyzer) units that students used the collect the scattering parameters."
-  },
-  {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "Note: * corresponding author"
-  },
-  {
-    "objectID": "publications.html#peer-reviewed-journal-papers",
-    "href": "publications.html#peer-reviewed-journal-papers",
-    "title": "Publications",
-    "section": "Peer-reviewed Journal Papers",
-    "text": "Peer-reviewed Journal Papers\n\n\n\nMolecular Control of Light–Matter Interactions in Plasmonic Nanogap Cavities Benjamin P. King, Rachel E. Bangle, Hengming Li, *Maiken Mikkelsen Oct 13, 2026\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('MjAyNg=='); return false;\"&gt;2026&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('cGVlci1yZXZpZXdlZA=='); return false;\"&gt;peer-reviewed&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('cGxhc21vbmljcw=='); return false;\"&gt;plasmonics&lt;/span&gt;\n\n\nBenjamin P. King, Rachel E. Bangle, Hengming Li, *Maiken Mikkelsen. 2026. Molecular Control of Light–Matter Interactions in Plasmonic Nanogap Cavities. ACS Photonics. doi: 10.1021/acsphotonics.6c01950.\n\n\n \n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "industry_experience.html",
-    "href": "industry_experience.html",
-    "title": "Industry Experience",
-    "section": "",
-    "text": "Embedded Systems Engineering Intern\n\nBorgWarner\n\nProduct Engineering Intern\n\nThe Woodbridge Group"
-  },
-  {
-    "objectID": "aboutme.html",
-    "href": "aboutme.html",
-    "title": "About Me",
-    "section": "",
-    "text": "I am a fourth year PhD student in the Department of Electrical and Computer Engineering at Duke University."
-  },
-  {
-    "objectID": "conference_proceedings.html",
-    "href": "conference_proceedings.html",
-    "title": "Conference Proceedings",
-    "section": "",
-    "text": "Note: * corresponding author"
-  },
-  {
-    "objectID": "conference_proceedings.html#conference-proceedings",
-    "href": "conference_proceedings.html#conference-proceedings",
-    "title": "Conference Proceedings",
-    "section": "Conference Proceedings",
-    "text": "Conference Proceedings\n\n\n\nControl of Light-Matter Interactions Through Molecular Design Benjamin P. King, Rachel E. Bangle, Hengming Li, *Maiken Mikkelsen May 6, 2026\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('MjAyNg=='); return false;\"&gt;2026&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('cGVlci1yZXZpZXdlZA=='); return false;\"&gt;peer-reviewed&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('cGxhc21vbmljcw=='); return false;\"&gt;plasmonics&lt;/span&gt;\n\n\nBenjamin P. King, Rachel E. Bangle, Hengming Li, *Maiken Mikkelsen. 2026. Control of Light-Matter Interactions Through Molecular Design. Optica Publishing Group.\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Ben King | Nanophotonics Engineer",
-    "section": "",
-    "text": "This is my personal website."
   }
 ]
